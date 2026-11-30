@@ -1,0 +1,949 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pathan Irshad Khan | Business Analytics Portfolio</title>
+
+    <meta name="description"
+          content="Portfolio of Pathan Irshad Khan, MBA student specializing in Business Analytics with 7 months of Sales Executive experience.">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        :root {
+            --primary: #2563eb;
+            --dark: #0f172a;
+            --text: #334155;
+            --light: #f8fafc;
+            --white: #ffffff;
+            --border: #e2e8f0;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: var(--white);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        /* NAVIGATION */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.96);
+            border-bottom: 1px solid var(--border);
+            z-index: 1000;
+        }
+
+        .nav-container {
+            max-width: 1150px;
+            margin: auto;
+            padding: 18px 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--dark);
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: var(--primary);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 25px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #475569;
+            font-size: 14px;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        /* HERO */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(135deg, #f8fafc 0%, #eef4ff 100%);
+            padding: 100px 25px 60px;
+        }
+
+        .hero-container {
+            max-width: 1150px;
+            width: 100%;
+            margin: auto;
+        }
+
+        .hero-content {
+            max-width: 760px;
+        }
+
+        .hello {
+            color: var(--primary);
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 {
+            font-size: clamp(42px, 7vw, 72px);
+            line-height: 1.05;
+            color: var(--dark);
+            margin-bottom: 18px;
+        }
+
+        .hero h1 span {
+            color: var(--primary);
+        }
+
+        .hero h2 {
+            font-size: clamp(20px, 3vw, 30px);
+            color: #475569;
+            font-weight: 500;
+            margin-bottom: 22px;
+        }
+
+        .hero p {
+            max-width: 700px;
+            color: #64748b;
+            font-size: 17px;
+            margin-bottom: 30px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(37, 99, 235, 0.25);
+        }
+
+        .btn-outline {
+            border: 1px solid #cbd5e1;
+            color: var(--dark);
+            background: white;
+        }
+
+        .btn-outline:hover {
+            border-color: var(--primary);
+            color: var(--primary);
+        }
+
+        /* GENERAL */
+        section {
+            padding: 90px 25px;
+        }
+
+        .container {
+            max-width: 1050px;
+            margin: auto;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 55px;
+        }
+
+        .section-title h2 {
+            font-size: 34px;
+            color: var(--dark);
+            margin-bottom: 10px;
+        }
+
+        .section-title p {
+            color: #64748b;
+        }
+
+        /* ABOUT */
+        .about {
+            background: white;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 45px;
+            align-items: center;
+        }
+
+        .about-text p {
+            margin-bottom: 18px;
+            color: #64748b;
+        }
+
+        .about-card {
+            background: var(--light);
+            border: 1px solid var(--border);
+            padding: 30px;
+            border-radius: 12px;
+        }
+
+        .about-card h3 {
+            color: var(--dark);
+            margin-bottom: 20px;
+        }
+
+        .info-row {
+            display: flex;
+            justify-content: space-between;
+            gap: 15px;
+            padding: 12px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .info-row:last-child {
+            border-bottom: none;
+        }
+
+        .info-row strong {
+            color: var(--dark);
+        }
+
+        /* EDUCATION */
+        .education {
+            background: var(--light);
+        }
+
+        .timeline {
+            max-width: 850px;
+            margin: auto;
+        }
+
+        .timeline-item {
+            position: relative;
+            padding: 0 0 35px 35px;
+            border-left: 2px solid #cbd5e1;
+        }
+
+        .timeline-item:last-child {
+            border-left: 2px solid transparent;
+        }
+
+        .timeline-item::before {
+            content: "";
+            position: absolute;
+            left: -8px;
+            top: 0;
+            width: 14px;
+            height: 14px;
+            background: var(--primary);
+            border-radius: 50%;
+        }
+
+        .timeline-item h3 {
+            color: var(--dark);
+            font-size: 20px;
+        }
+
+        .timeline-item h4 {
+            color: var(--primary);
+            font-weight: 500;
+            margin: 5px 0;
+        }
+
+        .timeline-item p {
+            color: #64748b;
+        }
+
+        /* EXPERIENCE */
+        .experience {
+            background: white;
+        }
+
+        .experience-card {
+            max-width: 850px;
+            margin: auto;
+            padding: 35px;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            background: white;
+            box-shadow: 0 8px 30px rgba(15, 23, 42, 0.05);
+        }
+
+        .experience-card h3 {
+            color: var(--dark);
+            font-size: 23px;
+        }
+
+        .experience-card .role {
+            color: var(--primary);
+            font-weight: 600;
+            margin: 5px 0 18px;
+        }
+
+        .experience-card ul {
+            margin-left: 20px;
+            color: #64748b;
+        }
+
+        .experience-card li {
+            margin-bottom: 8px;
+        }
+
+        /* PROJECTS */
+        .projects {
+            background: var(--light);
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .project-card {
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 30px;
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+        }
+
+        .project-card h3 {
+            color: var(--dark);
+            margin-bottom: 10px;
+        }
+
+        .project-card p {
+            color: #64748b;
+            margin-bottom: 15px;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #eff6ff;
+            color: var(--primary);
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+            margin: 3px;
+        }
+
+        /* SKILLS */
+        .skills {
+            background: white;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+        }
+
+        .skill {
+            padding: 20px;
+            text-align: center;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            color: var(--dark);
+            font-weight: 600;
+        }
+
+        /* CERTIFICATIONS */
+        .certifications {
+            background: var(--light);
+        }
+
+        .cert-card {
+            max-width: 850px;
+            margin: auto;
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 30px;
+        }
+
+        .cert-card p {
+            color: #64748b;
+            margin-bottom: 10px;
+        }
+
+        /* CONTACT */
+        .contact {
+            background: var(--dark);
+            color: white;
+        }
+
+        .contact .section-title h2 {
+            color: white;
+        }
+
+        .contact .section-title p {
+            color: #94a3b8;
+        }
+
+        .contact-box {
+            max-width: 700px;
+            margin: auto;
+            text-align: center;
+        }
+
+        .email {
+            display: inline-block;
+            color: white;
+            font-size: 19px;
+            text-decoration: none;
+            margin: 20px 0;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .social-links a {
+            color: white;
+            border: 1px solid #475569;
+            padding: 10px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .social-links a:hover {
+            border-color: #60a5fa;
+            color: #60a5fa;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #020617;
+            color: #64748b;
+            text-align: center;
+            padding: 22px;
+            font-size: 14px;
+        }
+
+        /* MOBILE */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .hero h1 {
+                font-size: 45px;
+            }
+
+            .about-grid,
+            .project-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .skills-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            section {
+                padding: 70px 20px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero h1 {
+                font-size: 38px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+    <div class="nav-container">
+
+        <a href="#home" class="logo">
+            Irshad<span>.</span>
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+    </div>
+</nav>
+
+
+<!-- HOME -->
+<section id="home" class="hero">
+
+    <div class="hero-container">
+
+        <div class="hero-content">
+
+            <div class="hello">
+                HELLO, I'M
+            </div>
+
+            <h1>
+                Pathan <span>Irshad Khan</span>
+            </h1>
+
+            <h2>
+                MBA Student | Business Analytics | Sales Experience
+            </h2>
+
+            <p>
+                MBA student specializing in Business Analytics with a
+                BBA background and 7 months of professional experience
+                as a Sales Executive. Interested in applying business
+                and analytical skills to real-world problems.
+            </p>
+
+            <div class="buttons">
+                <a href="#about" class="btn btn-primary">
+                    Explore My Portfolio
+                </a>
+
+                <a href="#contact" class="btn btn-outline">
+                    Contact Me
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+<section id="about" class="about">
+
+    <div class="container">
+
+        <div class="section-title">
+            <h2>About Me</h2>
+            <p>My academic and professional journey</p>
+        </div>
+
+        <div class="about-grid">
+
+            <div class="about-text">
+
+                <p>
+                    I am Pathan Irshad Khan, currently pursuing an MBA
+                    in Business Analytics at Lovely Professional University.
+                </p>
+
+                <p>
+                    I completed my Bachelor of Business Administration
+                    in Business Management from Yogi Vemana University
+                    during 2022–2025.
+                </p>
+
+                <p>
+                    Alongside my academic journey, I have 7 months of
+                    professional experience as a Sales Executive. This
+                    experience has helped me develop practical exposure
+                    to business, customers, communication and sales.
+                </p>
+
+                <p>
+                    I am interested in developing my capabilities in
+                    Business Analytics and using data-driven thinking
+                    to support better business decisions.
+                </p>
+
+            </div>
+
+
+            <div class="about-card">
+
+                <h3>Profile</h3>
+
+                <div class="info-row">
+                    <strong>Name</strong>
+                    <span>Pathan Irshad Khan</span>
+                </div>
+
+                <div class="info-row">
+                    <strong>Current Role</strong>
+                    <span>MBA Student</span>
+                </div>
+
+                <div class="info-row">
+                    <strong>Specialization</strong>
+                    <span>Business Analytics</span>
+                </div>
+
+                <div class="info-row">
+                    <strong>Experience</strong>
+                    <span>7 Months – Sales Executive</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- EDUCATION -->
+<section id="education" class="education">
+
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Education</h2>
+            <p>My academic background</p>
+        </div>
+
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+
+                <h3>Master of Business Administration (MBA)</h3>
+
+                <h4>Business Analytics</h4>
+
+                <p>
+                    Lovely Professional University
+                    <br>
+                    2026 – 2028
+                </p>
+
+            </div>
+
+
+            <div class="timeline-item">
+
+                <h3>Bachelor of Business Administration (BBA)</h3>
+
+                <h4>Business Management</h4>
+
+                <p>
+                    Yogi Vemana University
+                    <br>
+                    2022 – 2025
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- EXPERIENCE -->
+<section id="experience" class="experience">
+
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Experience</h2>
+            <p>Professional experience</p>
+        </div>
+
+
+        <div class="experience-card">
+
+            <h3>Sales Executive</h3>
+
+            <div class="role">
+                7 Months of Professional Experience
+            </div>
+
+            <ul>
+                <li>
+                    Gained practical experience in a professional
+                    sales environment.
+                </li>
+
+                <li>
+                    Developed customer communication and relationship
+                    management skills.
+                </li>
+
+                <li>
+                    Gained exposure to sales processes, customer
+                    requirements and business interactions.
+                </li>
+
+                <li>
+                    Developed an understanding of how customer needs
+                    and business objectives connect with sales activities.
+                </li>
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROJECTS -->
+<section id="projects" class="projects">
+
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Projects</h2>
+            <p>Academic and practical work</p>
+        </div>
+
+
+        <div class="project-grid">
+
+            <div class="project-card">
+
+                <h3>
+                    HPCL Cost of Capital Analysis
+                </h3>
+
+                <p>
+                    Academic work focused on analysing the cost of
+                    capital of HPCL and applying financial concepts
+                    to a real business context.
+                </p>
+
+                <span class="tag">Finance</span>
+                <span class="tag">Business Analysis</span>
+                <span class="tag">Cost of Capital</span>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <h3>
+                    FINM542 Group Assignment
+                </h3>
+
+                <p>
+                    Academic group assignment involving business and
+                    financial analysis presented through a structured
+                    presentation.
+                </p>
+
+                <span class="tag">Business</span>
+                <span class="tag">Analysis</span>
+                <span class="tag">Presentation</span>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <h3>
+                    Business Analytics Projects
+                </h3>
+
+                <p>
+                    New Business Analytics projects will be added as
+                    part of my MBA learning journey.
+                </p>
+
+                <span class="tag">Coming Soon</span>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <h3>
+                    Data Analysis Portfolio
+                </h3>
+
+                <p>
+                    Practical Excel, Power BI and data analysis work
+                    will be added here as projects are completed.
+                </p>
+
+                <span class="tag">Coming Soon</span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SKILLS -->
+<section id="skills" class="skills">
+
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Skills</h2>
+            <p>Skills and tools</p>
+        </div>
+
+
+        <div class="skills-grid">
+
+            <div class="skill">Business Analysis</div>
+
+            <div class="skill">Sales</div>
+
+            <div class="skill">Customer Relationship</div>
+
+            <div class="skill">Microsoft Excel</div>
+
+            <div class="skill">Microsoft PowerPoint</div>
+
+            <div class="skill">Microsoft Word</div>
+
+            <div class="skill">Communication</div>
+
+            <div class="skill">Presentation</div>
+
+            <div class="skill">Problem Solving</div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CERTIFICATIONS -->
+<section id="certifications" class="certifications">
+
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Certifications</h2>
+            <p>Professional learning and certifications</p>
+        </div>
+
+
+        <div class="cert-card">
+
+            <p>
+                <strong>LinkedIn Learning Certifications</strong>
+            </p>
+
+            <p>
+                Certification details will be added here.
+                This section will be updated with my completed
+                LinkedIn Learning courses and certificates.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>Let's Connect</h2>
+
+            <p>
+                Interested in connecting? Feel free to reach out.
+            </p>
+
+        </div>
+
+
+        <div class="contact-box">
+
+            <a href="mailto:irshadkhanpathan.ba@gmail.com"
+               class="email">
+                irshadkhanpathan.ba@gmail.com
+            </a>
+
+
+            <div class="social-links">
+
+                <a href="#" target="_blank">
+                    LinkedIn
+                </a>
+
+                <a href="https://github.com/irshadkhan-ba"
+                   target="_blank">
+                    GitHub
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+
+    © 2026 Pathan Irshad Khan. All Rights Reserved.
+
+</footer>
+
+
+</body>
+</html>
